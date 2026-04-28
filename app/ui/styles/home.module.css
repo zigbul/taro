@@ -1,0 +1,21 @@
+.home {
+  width: 100vw;
+  min-height: 100vh;
+  padding: 265px 155px 0 58px;
+  background-image: url(/bg.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: #ffffff;
+  line-height: 100%;
+}
+
+.home-title {
+  padding-bottom: 25px;
+  font-size: 64px;
+}
+
+.home-subtitle {
+  padding-bottom: 65px;
+  font-size: 24px;
+}

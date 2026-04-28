@@ -1,0 +1,61 @@
+.natal {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #434343;
+  font-size: 11px;
+}
+
+.natal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25.72px;
+  width: 569px;
+  height: 708px;
+  padding: 36.75px 62.39px 47.77px 38.68px;
+  background-color: #222425;
+}
+
+.natal-title {
+  font-size: 15px;
+  color: #ffffff;
+}
+
+.natal-item-wrapper {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 7.35px;
+}
+
+.natal-wrapper {
+  display: flex;
+  gap: 43.67px;
+}
+
+.natal-input {
+  height: 39.19723129272461;
+  padding: 9.8px 19.96px;
+  border-radius: 10px;
+  border-width: 1px;
+  border-color: #434343;
+  color: #ffffff;
+}
+
+.natal-button {
+  width: 467.9276428222656px;
+  height: 39.19723129272461px;
+  margin-top: 20.83px;
+  border-radius: 10px;
+  border-width: 1px;
+  border-color: #434343;
+  background-color: #dfdfdf;
+  color: #000000;
+}
+
+.natal-checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 11.23px;
+}
